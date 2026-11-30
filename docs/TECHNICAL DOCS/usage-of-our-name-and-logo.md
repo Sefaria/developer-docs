@@ -50,6 +50,10 @@ Sefaria’s links dataset (the connections between texts in our library, such as
 
 Under this license you may copy, redistribute, adapt, and build on the links data for any purpose, including commercial use, as long as you give appropriate attribution. That means crediting Sefaria as the source, linking to the license, and saying whether you made changes.&#x20;
 
+## Unknown Licenses
+
+In some cases, the license is designated as unknown. In those cases, developers should assume the same legal requirements as CC-BY-NC unless clarified otherwise.&#x20;
+
 ## Usage of Sefaria's Name and Logo
 
 While we make our data and code freely available for others to reuse, the same is not true of the name Sefaria and associated logos, which are under trademark. This trademark is essential, as it clarifies to users whether a particular application was developed by Sefaria or by a third party. That being said, we do offer the following badges for open use. These indicate to users that your project is powered by Sefaria, though not developed by Sefaria.
