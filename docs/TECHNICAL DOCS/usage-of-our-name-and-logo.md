@@ -52,7 +52,7 @@ Under this license you may copy, redistribute, adapt, and build on the links dat
 
 ## Unknown Licenses
 
-In some cases, the license is designated as unknown. In those cases, developers should assume the same legal requirements as CC-BY-NC unless clarified otherwise.&#x20;
+In some cases, the license on a text is designated as unknown. In those cases, developers should assume the same legal requirements as CC-BY-NC unless clarified otherwise.&#x20;
 
 ## Usage of Sefaria's Name and Logo
 
