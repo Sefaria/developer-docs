@@ -1,0 +1,34 @@
+navigation:
+  - kind: home
+    name: Home
+  - kind: guide
+    directory: docs
+    name: Docs
+  - kind: recipes
+    directory: recipes
+    name: Recipes
+    hidden: true
+  - kind: reference
+    directory: reference
+    name: API Reference
+  - kind: changelog
+    name: Changelog
+    hidden: true
+  - kind: discuss
+    name: Discussions
+    hidden: true
+  - kind: url
+    url: https://github.com/Sefaria/Sefaria-Project
+    name: GitHub
+  - kind: url
+    url: https://donate.sefaria.org/give/451346/#!/donation/checkout?c_src=HeaderDev
+    name: Donate
+  - kind: custom_pages
+    slug: contact-us
+    name: Get in Touch
+  - kind: url
+    url: https://sefaria.org
+    name: Sefaria Library
+  - kind: url
+    url: https://voices.sefaria.org
+    name: Voices on Sefaria
