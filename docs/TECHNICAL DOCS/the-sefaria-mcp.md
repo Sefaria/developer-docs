@@ -20,7 +20,7 @@ An MCP is a standardized way for LLMs to connect to external data sources and AP
 
 This tool allows your AI assistant of choice to converse directly with the Sefaria API. This means your LLM can search and retrieve any data and write the code you need to build tools and programs based on Sefaria’s indices. Connect to Claude Code, Cursor, or any other MCP-Compatible AI tool, and watch the JavaScript write itself.
 
-### The Sefaria Texts MCP - [http://chat.sefaria.org/mcp](http://chat.sefaria.org/mcp/ "http://chat.sefaria.org/mcp/")
+### The Sefaria Texts MCP - [https://chat.sefaria.org/mcp](https://chat.sefaria.org/mcp)
 
 This tool allows your AI assistant of choice to converse directly with the Sefaria Library. This means your LLM can search and retrieve any text from our database and return a response with precise citations to specific sources. Now, when you ask Claude or ChatGPT what Rashi says about Genesis 1:6, you can be sure you’re getting a precise answer.
 
@@ -33,7 +33,7 @@ This tool allows your AI assistant of choice to converse directly with the Sefar
 ## Quick Setup Guide
 
 1. Copy the relevant MCP URL:
-   1. Sefaria Texts MCP: [http://chat.sefaria.org/mcp](http://chat.sefaria.org/mcp/ "http://chat.sefaria.org/mcp/")
+   1. Sefaria Texts MCP: [https://chat.sefaria.org/mcp](https://chat.sefaria.org/mcp)
    2. Sefaria Developers MCP: [https://developers.sefaria.org/mcp](https://developers.sefaria.org/mcp)
 2. Ensure `no auth` option is toggled
 3. Add to your AI Tool:
