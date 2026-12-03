@@ -1,7 +1,7 @@
 ---
 title: API Keys for Building With Sefaria’s Data
 deprecated: false
-hidden: false
+hidden: true
 metadata:
   robots: index
 ---
