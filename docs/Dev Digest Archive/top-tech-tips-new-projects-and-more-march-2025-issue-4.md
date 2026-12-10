@@ -43,7 +43,7 @@ Want to know who else is using Sefaria to build apps and projects powered by our
 
 Have a project powered by Sefaria data and don’t see yourself on the page? We want to hear about it! Fill out the form below to let us know and share what you’re building.
 
-[SUBMIT YOUR PROJECT](https://sefaria.formstack.com/forms/powered_by_sefaria_submission_form)
+[SUBMIT YOUR PROJECT](https://www.sefaria.org/settings/developer?share)
 
 ## QUICK TECH TIP: Hebrew Author Names
 
