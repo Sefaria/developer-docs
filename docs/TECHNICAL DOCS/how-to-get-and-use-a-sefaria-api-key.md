@@ -87,6 +87,6 @@ Built something with Sefaria? Select **Publish project** on your project. Our te
 
 ## Need help?
 
-Read the [API key FAQ](), visit developers.sefaria.org, or email [developers@sefaria.org](mailto:developers@sefaria.org).
+Read the [API key FAQ](https://developers.sefaria.org/docs/faqs-api-keys-for-building-with-sefarias-data), visit developers.sefaria.org, or email [developers@sefaria.org](mailto:developers@sefaria.org).
 
 <br />
