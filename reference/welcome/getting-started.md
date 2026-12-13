@@ -2,7 +2,7 @@
 title: Getting Started With the Sefaria API
 excerpt: >-
   Learn how to use the Sefaria API to access Jewish texts and their
-  interconnections. Get started without needing API keys or authorization.
+  interconnections.
 deprecated: false
 hidden: false
 link:
@@ -32,8 +32,6 @@ This is where you will find documentation and interactive playgrounds for many o
 For additional documentation, [check out our technical docs](https://developers.sefaria.org/docs/welcome).
 
 ## Getting Started
-
-You don't need much in order to get started with our API; all of our currently documented endpoints can be accessed without API keys, tokens, or authorization.
 
 **Need a simple example?** In this [tutorial](ref:tutorial-dvar-torah-outliner), we guide you step by step through a short script that uses a handful of endpoints.
 
