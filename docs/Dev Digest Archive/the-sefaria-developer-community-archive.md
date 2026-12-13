@@ -101,7 +101,7 @@ Six projects were added to the ecosystem:&#x20;
 - **Torah MCP** – Claude integration via Model Context Protocol for grounded AI responses&#x20;
 - **Notable submission**: AutoParashah – an AI-powered weekly publication with interpretive analysis of Rashi commentary, available in 4 languages (EN, PT, ES, FR).
 
-  &#x20;[Submit your project here](https://sefaria.formstack.com/forms/powered_by_sefaria_submission_form)&#x20;
+  &#x20;[Submit your project here](https://www.sefaria.org/settings/developer?share)&#x20;
 
 ### 💡 Community Insight&#x20;
 
@@ -159,7 +159,7 @@ Four new projects were added to the **Powered-by-Sefaria page**:&#x20;
 - &#x20;**HolyScroll**: Open-source iPhone app for distraction-free study&#x20;
 - **Kabbalah of Time** - Kabbalistic yearly cycle mapper&#x20;
 
-Projects can be submitted via the [community submission form](https://sefaria.formstack.com/forms/powered_by_sefaria_submission_form).
+Projects can be submitted via the [community submission form](https://www.sefaria.org/settings/developer?share).
 
 ## August 7th, 2026: Weekly Review
 
