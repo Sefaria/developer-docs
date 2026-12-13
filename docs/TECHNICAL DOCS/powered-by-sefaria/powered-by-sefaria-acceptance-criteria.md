@@ -29,7 +29,7 @@ Sefaria reviews each application individually and exercises full discretion in d
 - Engage in disruptive or illegal misuse of facilities
 - Are otherwise inconsistent with Sefaria’s mission or values, as determined by Sefaria
 
-Scholarly exception: Projects that study movements or traditions historically related to Judaism through an academic or educational lens may be eligible, provided they meet the other eligibility criteria.
+**Scholarly exception:** Projects that study movements or traditions historically related to Judaism through an academic or educational lens may be eligible, provided they meet the other eligibility criteria.
 
 Selection for Powered by Sefaria is at Sefaria’s discretion. Sefaria reserves the right to decline or remove a project from listing at any time.
 
