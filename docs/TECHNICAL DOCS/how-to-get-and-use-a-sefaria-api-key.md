@@ -2,7 +2,7 @@
 title: How to Get and Use a Sefaria API key
 excerpt: Create a free API key in Developer Settings on Sefaria.org.
 deprecated: false
-hidden: true
+hidden: false
 metadata:
   robots: index
 ---
