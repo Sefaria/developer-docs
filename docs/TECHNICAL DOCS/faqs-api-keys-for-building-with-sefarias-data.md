@@ -12,7 +12,7 @@ metadata:
 ---
 Dec 13, 2026 — Sefaria’s API powers dozens of apps, websites, classroom tools, and research projects. Now, with the introduction of API keys, our team can understand how you’re using our data so we can support you and keep the Sefaria Library running smoothly.
 
-<br />Below are answers to some common questions about API keys and how to use them.
+Below are answers to some common questions about API keys and how to use them.
 
 ### Basic Information
 
