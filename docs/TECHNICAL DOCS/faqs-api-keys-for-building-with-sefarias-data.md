@@ -4,7 +4,9 @@ excerpt: >-
   Developers can now create a free API key to use when building with Sefaria’s
   data. Here’s what you need to know.
 deprecated: false
-hidden: true
+hidden: false
+link:
+  new_tab: false
 metadata:
   robots: index
 ---
